@@ -1,0 +1,32 @@
+[
+  {
+    "raw_document_fixture_id": "doc-apple-product",
+    "ticker": "AAPL",
+    "company_name": "Apple Inc.",
+    "event_type": "product_launch",
+    "claim": "Apple announced a new product line at a public company event.",
+    "event_date": "2024-01-02",
+    "expected_date": null,
+    "confirmation_status": "confirmed",
+    "source_quality": 0.65,
+    "confidence_score": 0.82,
+    "materiality_score": 0.55,
+    "risk_score": 0.28,
+    "risk_flags": ["fixture_data"]
+  },
+  {
+    "raw_document_fixture_id": "doc-msft-contract",
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation",
+    "event_type": "government_contract",
+    "claim": "Microsoft confirmed a public sector cloud contract.",
+    "event_date": "2024-01-03",
+    "expected_date": null,
+    "confirmation_status": "confirmed",
+    "source_quality": 0.65,
+    "confidence_score": 0.88,
+    "materiality_score": 0.62,
+    "risk_score": 0.22,
+    "risk_flags": ["fixture_data"]
+  }
+]

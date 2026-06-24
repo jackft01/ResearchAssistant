@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Sample News",
+    "source_type": "fixture",
+    "base_url": "https://example.com",
+    "default_quality": 0.65
+  }
+]

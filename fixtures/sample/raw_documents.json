@@ -1,0 +1,26 @@
+[
+  {
+    "fixture_id": "doc-apple-product",
+    "source_name": "Sample News",
+    "ticker": "AAPL",
+    "url": "https://example.com/aapl-product",
+    "title": "Apple announces a new product line",
+    "published_at": "2024-01-02T14:00:00Z",
+    "raw_text": "Apple announced a new product line during a public company event.",
+    "metadata": {
+      "fixture": true
+    }
+  },
+  {
+    "fixture_id": "doc-msft-contract",
+    "source_name": "Sample News",
+    "ticker": "MSFT",
+    "url": "https://example.com/msft-contract",
+    "title": "Microsoft confirms a public sector cloud contract",
+    "published_at": "2024-01-03T13:00:00Z",
+    "raw_text": "Microsoft confirmed a public sector cloud contract in a company press release.",
+    "metadata": {
+      "fixture": true
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "cik": "0000320193",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "active": 1
+  },
+  {
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "cik": "0000789019",
+    "sector": "Technology",
+    "industry": "Software",
+    "active": 1
+  }
+]
